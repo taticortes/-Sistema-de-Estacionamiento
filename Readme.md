@@ -2,7 +2,7 @@
 
 ##  Descripción General
 
-**ParkBill** es un sistema de facturación de estacionamiento desarrollado en **Python**, que implementa tres patrones fundamentales de la **Programación Orientada a Objetos (POO)**:
+**-Sistema-de-estacionamiento** es un sistema de facturación de estacionamiento desarrollado en **Python**, que implementa tres patrones fundamentales de la **Programación Orientada a Objetos (POO)**:
 
 - **Herencia y Polimorfismo**
 - **Singleton**
@@ -10,7 +10,7 @@
 
 ##  Estructura del Proyecto
 
-ParkBill/
+-Sistema-de-estacionamiento/
 │
 ├── herencia_polimorfismo.py # Clases base y subclases (Herencia y Polimorfismo)
 ├── singleton.py # Clase Singleton (Configuración global)
@@ -18,7 +18,7 @@ ParkBill/
 ├── main.py # Script principal que integra todo
 └── README.md # Documentación del proyecto
 
-▶️ Cómo Ejecutar el Proyecto
+ Cómo Ejecutar el Proyecto
 Requisitos:
 
 Python 3.8 
