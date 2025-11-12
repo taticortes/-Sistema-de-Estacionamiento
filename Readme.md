@@ -1,6 +1,6 @@
 # 🚗  Sistema de Estacionamiento
 
-## 📘 Descripción General
+##  Descripción General
 
 **ParkBill** es un sistema de facturación de estacionamiento desarrollado en **Python**, que implementa tres patrones fundamentales de la **Programación Orientada a Objetos (POO)**:
 
@@ -8,7 +8,7 @@
 - **Singleton**
 - **Strategy**
 
-## 📂 Estructura del Proyecto
+##  Estructura del Proyecto
 
 ParkBill/
 │
